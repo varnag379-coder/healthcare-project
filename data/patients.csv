@@ -1,0 +1,11 @@
+patient_id,state,is_diabetic,has_hba1c_test
+1,CA,1,1
+2,CA,1,0
+3,CA,0,0
+4,TX,1,1
+5,TX,1,0
+6,TX,1,1
+7,NY,1,1
+8,NY,1,0
+9,FL,1,1
+10,FL,1,0
